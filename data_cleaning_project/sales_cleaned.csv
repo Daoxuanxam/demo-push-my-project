@@ -1,0 +1,6 @@
+Order_ID,Order_Date,Customer,Product,Sales,Quantity,Year,Month
+1001,2024-01-05,An,Laptop,1500.0,1.0,2024,1
+1002,2024-02-10,Binh,Mouse,25.0,2.0,2024,2
+1003,2024-03-15,Cuong,Keyboard,75.0,1.0,2024,3
+1004,2024-04-20,Dung,Monitor,300.0,3.0,2024,4
+1009,2024-09-30,Lan,Monitor,266.1111111111111,1.0,2024,9
